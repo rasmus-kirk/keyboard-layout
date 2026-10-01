@@ -5,6 +5,7 @@
   inputs.klfc.url = "github:rasmus-kirk/klfc";
 
   outputs = {
+    self,
     nixpkgs,
     klfc,
     ...
@@ -16,6 +17,8 @@
           pkgs = import nixpkgs {inherit system;};
         });
   in {
+    nixosModules.default = import ./module.nix self;
+
     formatter = forAllSystems ({pkgs}: pkgs.alejandra);
 
     packages = forAllSystems ({pkgs}: let
