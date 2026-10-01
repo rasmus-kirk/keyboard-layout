@@ -22,7 +22,7 @@
     formatter = forAllSystems ({pkgs}: pkgs.alejandra);
 
     packages = forAllSystems ({pkgs}: let
-      klfcPkg = klfc.packages.${pkgs.system}.default;
+      klfcPkg = klfc.packages.${pkgs.stdenv.hostPlatform.system}.default;
       rk = pkgs.stdenv.mkDerivation rec {
         name = "rk";
         src = ./.;
