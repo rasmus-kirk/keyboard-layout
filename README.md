@@ -7,20 +7,16 @@ My custom keyboard layout, which is the standard American ISO-105 keyboard layou
 - `CapsLock + k`: Up
 - `CapsLock + l`: Right
 - `CapsLock + ;`: Escape
-- `CapsLock + g`: Backspace
+- `CapsLock + u`: Backspace
 - `CapsLock + Space`: Enter
-- `CapsLock + s`: æ
-- `CapsLock + d`: ø
-- `CapsLock + f`: å
-- `CapsLock + u`: æ
-- `CapsLock + i`: ø
-- `CapsLock + o`: å
-- `CapsLock + S`: Æ
-- `CapsLock + D`: Ø
-- `CapsLock + F`: Å
-- `CapsLock + U`: Æ
-- `CapsLock + I`: Ø
-- `CapsLock + O`: Å
+- `CapsLock + n`: Page Down
+- `CapsLock + m`: Page Up
+- `CapsLock + i`: æ
+- `CapsLock + o`: ø
+- `CapsLock + p`: å
+- `CapsLock + I`: Æ
+- `CapsLock + O`: Ø
+- `CapsLock + P`: Å
 - `LeftShift + RightShift`: Caps Lock
 
 ![Keyboard Layout](./keyboard-layout.png)
