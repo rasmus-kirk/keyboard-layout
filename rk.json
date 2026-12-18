@@ -34,7 +34,6 @@
         { "pos": "]", "letters": [ "]", "}" ] },
         { "pos": "\\", "letters": [ "\\", "|" ] },
         { "pos": "A", "letters": [ "a", "A" ] },
-        { "pos": "G", "letters": [ "g", "G" ] },
         { "pos": "'", "letters": [ "'", "\"" ] },
         { "pos": "Z", "letters": [ "z", "Z" ] },
         { "pos": "X", "letters": [ "x", "X" ] },
@@ -45,8 +44,7 @@
         { "pos": "M", "letters": [ "m", "M" ] },
         { "pos": ",", "letters": [ ",", "<" ] },
         { "pos": ".", "letters": [ ".", ">" ] },
-        { "pos": "/", "letters": [ "/", "?" ] },
-        { "pos": "Space", "letters": [ " ", " ", " " ] }
+        { "pos": "/", "letters": [ "/", "?" ] }
       ]
     },
     {
@@ -67,7 +65,9 @@
         { "pos": "J",     "letters": [ "j", "J", "Down"   ] },
         { "pos": "K",     "letters": [ "k", "K", "Up"     ] },
         { "pos": "L",     "letters": [ "l", "L", "Right"  ] },
-        { "pos": ";",     "letters": [ ";", ":", "Escape" ] }
+        { "pos": ";",     "letters": [ ";", ":", "Escape" ] },
+        { "pos": "G",     "letters": [ "g", "G", "Backspace" ] },
+        { "pos": "Space", "letters": [ " ", " ", "Enter" ] }
       ]
     },
     {

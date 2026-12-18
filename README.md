@@ -6,6 +6,9 @@ My custom keyboard layout, which is the standard American ISO-105 keyboard layou
 - `CapsLock + j`: Down
 - `CapsLock + k`: Up
 - `CapsLock + l`: Right
+- `CapsLock + ;`: Escape
+- `CapsLock + g`: Backspace
+- `CapsLock + Space`: Enter
 - `CapsLock + s`: æ
 - `CapsLock + d`: ø
 - `CapsLock + f`: å
