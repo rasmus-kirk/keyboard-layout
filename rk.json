@@ -33,16 +33,12 @@
         { "pos": "]", "letters": [ "]", "}" ] },
         { "pos": "\\", "letters": [ "\\", "|" ] },
         { "pos": "A", "letters": [ "a", "A" ] },
-        { "pos": "S", "letters": [ "s", "S" ] },
-        { "pos": "D", "letters": [ "d", "D" ] },
-        { "pos": "F", "letters": [ "f", "F" ] },
         { "pos": "G", "letters": [ "g", "G" ] },
         { "pos": "'", "letters": [ "'", "\"" ] },
         { "pos": "Z", "letters": [ "z", "Z" ] },
         { "pos": "X", "letters": [ "x", "X" ] },
         { "pos": "C", "letters": [ "c", "C" ] },
         { "pos": "V", "letters": [ "v", "V" ] },
-        { "pos": "B", "letters": [ "b", "B" ] },
         { "pos": ",", "letters": [ ",", "<" ] },
         { "pos": ".", "letters": [ ".", ">" ] },
         { "pos": "/", "letters": [ "/", "?" ] }
@@ -53,7 +49,10 @@
       "keys": [
         { "pos": "I",     "letters": [ "i", "I", "æ", "Æ"  ] },
         { "pos": "O",     "letters": [ "o", "O", "ø", "Ø"  ] },
-        { "pos": "P",     "letters": [ "p", "P", "å", "Å"  ] }
+        { "pos": "P",     "letters": [ "p", "P", "å", "Å"  ] },
+        { "pos": "S",     "letters": [ "s", "S", "æ", "Æ"  ] },
+        { "pos": "D",     "letters": [ "d", "D", "ø", "Ø"  ] },
+        { "pos": "F",     "letters": [ "f", "F", "å", "Å"  ] }
       ]
     },
     {
@@ -67,7 +66,8 @@
         { "pos": "U",     "letters": [ "u", "U", "Backspace" ] },
         { "pos": "N",     "letters": [ "n", "N", "PageDown" ] },
         { "pos": "M",     "letters": [ "m", "M", "PageUp" ] },
-        { "pos": "Space", "letters": [ " ", " ", "Enter" ] }
+        { "pos": "B",     "letters": [ "b", "B", "Enter" ] },
+        { "pos": "Space", "letters": [ " ", " ", " " ] }
       ]
     },
     {
