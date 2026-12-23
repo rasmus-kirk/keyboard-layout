@@ -77,5 +77,14 @@
         { "pos": "Shift_R", "letters": [ "Shift_R", "CapsLock" ] }
       ]
     }
+  ],
+  "variants": [
+    {
+      "name": "strict",
+      "singletonKeys": [
+        [ "Backspace", "" ],
+        [ "Enter", "" ]
+      ]
+    }
   ]
 }
