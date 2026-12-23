@@ -3,6 +3,7 @@
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
   inputs.klfc.url = "github:rasmus-kirk/klfc";
+  inputs.klfc.inputs.nixpkgs.follows = "nixpkgs";
 
   outputs = {
     self,
