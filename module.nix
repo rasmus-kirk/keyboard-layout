@@ -8,6 +8,7 @@ self: {
 }:
 with lib; let
   cfg = config.kirk.keyboardLayout;
+  layoutJson = importJSON "${self}/${cfg.layout}.json";
 
   xmlDescription = escapeXML cfg.description;
 
@@ -77,7 +78,8 @@ in {
 
     description = mkOption {
       type = types.str;
-      default = "Custom KLFC layout";
+      default = layoutJson.fullName;
+      defaultText = literalMD "`fullName` of `<layout>.json` in this flake.";
       description = "Human-readable layout description for the XKB registry.";
     };
 
@@ -89,7 +91,7 @@ in {
 
     variants = mkOption {
       type = types.listOf types.str;
-      default = map (variant: variant.name) ((importJSON "${self}/${cfg.layout}.json").variants or []);
+      default = map (variant: variant.name) (layoutJson.variants or []);
       defaultText = literalMD "The names in `variants` of `<layout>.json` in this flake.";
       description = "Variants of the layout in `package` that the XKB registry lists.";
     };
