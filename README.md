@@ -18,6 +18,7 @@ My custom keyboard layout, which is the standard American ISO-105 keyboard layou
 - `CapsLock + O`: Ø
 - `CapsLock + P`: Å
 - `LeftShift + RightShift`: Caps Lock
+- `<`, the ISO key left of `z`: Shift + CapsLock
 
 ![Keyboard Layout](./keyboard-layout.png)
 

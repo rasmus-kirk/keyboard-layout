@@ -4,7 +4,8 @@
   "copyright": "Public Domain",
   "version": "1.0",
   "singletonKeys": [
-    [ "CapsLock", "Extend" ]
+    [ "CapsLock", "Extend" ],
+    [ "Iso", "shift:Shift,Extend" ]
   ],
   "keysWithShiftlevels": [
     {
